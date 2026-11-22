@@ -5,14 +5,13 @@ Homebrew formulae for my open-source tools.
 ## Usage
 
 ```bash
-brew tap jinnu92/tap
-brew install jinnu92/tap/<formula>
+brew install jinnu92/tap/hackers-terminal-setup
 ```
 
 ## Formulae
 
 | Formula | Project | Status |
 |---|---|---|
-| `hackers-terminal-setup` | [Hackers Terminal Setup](https://github.com/jinnu92/Hackers-terminal-setup): one script to build a security, dev and AI terminal on macOS and Linux | Coming with the next release |
+| `hackers-terminal-setup` | [Hackers Terminal Setup](https://github.com/jinnu92/Hackers-terminal-setup): one script to build a security, dev and AI terminal on macOS and Linux | Available (2.1.0) |
 
-Until the formula is published, install from the project repository's README.
+The formula installs only the launcher command, `hackers-terminal-setup`. Run it with `--dry-run --all` to see what an install would do before changing anything.
