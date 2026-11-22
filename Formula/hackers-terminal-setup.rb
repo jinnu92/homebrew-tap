@@ -1,9 +1,9 @@
 class HackersTerminalSetup < Formula
   desc "Installer for a security, development and AI terminal environment"
   homepage "https://github.com/jinnu92/Hackers-terminal-setup"
-  url "https://github.com/jinnu92/Hackers-terminal-setup/releases/download/v2.1.0/ter.sh"
-  version "2.1.0"
-  sha256 "c950bfd3aa05b54f6ab51f9dd044fb03dbc0c00c23083b94c604d27f702c22b0"
+  url "https://github.com/jinnu92/Hackers-terminal-setup/releases/download/v2.1.1/ter.sh"
+  version "2.1.1"
+  sha256 "f57fbed6a4b857b23da8590dfb03f92b43e3da5b85ef48c101ec3eebd7823b1f"
   license "MIT"
 
   def install
